@@ -1,0 +1,41 @@
+{% extends 'basetemplate.html'%}
+{%load static%}
+{% block title %}ัหน้าสินคัา{% endblock %}
+{% block content %}
+<div class="row justify-content-center g-4">
+    <div class="card" style="width: 18rem;">
+        <img src="{% static 'images/J.jfif' %}" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">รถจักรยาน</h5>
+            <p class="card-text">รถแรงใส่เกียร์รื่นไหล</p>
+            <div class="text-end">
+                <span class="badge bg-success fs-6">1,000 บาท</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="card" style="width: 18rem;">
+        <img src="{% static 'images/K.jfif' %}" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">แก้วน้ำ</h5>
+            <p class="card-text">ไม่แตกไม่ร้าว ทนทานใช้งานได้นาน</p>
+            <div class="text-end">
+                <span class="badge bg-success fs-6">80 บาท</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="card" style="width: 18rem;">
+        <img src="{% static 'images/N.jfif' %}" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">น้ำเพียวไลฟ์</h5>
+            <p class="card-text">ดื่มแล้วฟิต มีพลังตลอดวัน</p>
+            <div class="text-end">
+                <span class="badge bg-success fs-6">10 บาท</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+ิ

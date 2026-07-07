@@ -1,0 +1,25 @@
+
+{% extends 'basetemplate.html'%}
+{%load static%}
+{% block title %}เกี่ยวกับฉัน{% endblock %}
+{% block content %}
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">รหัสประชาการ</th>
+      <th scope="col">ชื่อสกุล</th>
+      <th scope="col">อายุ</th>
+    </tr>
+  </thead>
+  <tbody>
+     {% for person in all_person %}
+    <tr>
+      <td>{{person.id}}</td>
+      <td>{{person.name}}</td>
+      <td>{{person.age}}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+{% endblock %}

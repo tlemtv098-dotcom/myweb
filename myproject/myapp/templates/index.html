@@ -1,0 +1,61 @@
+{% extends 'basetemplate.html' %} <!-- เปลี่ยน 'basetemplate.html' เป็นชื่อไฟล์เบสเทมเพลตของคุณ เช่น layout.html หรือ master.html -->
+
+{% block title %}Cs-kpru{% endblock %}
+{%load static%}
+{% block content %}
+
+
+
+
+<div class="container my-5">
+    
+    <!-- ส่วนต้อนรับผู้ใช้งาน (Hero Section) -->
+    <div class="p-5 mb-4 bg-light rounded-3 shadow-sm border">
+        <div class="container-fluid py-5 text-center">
+            <h1 class="display-5 fw-bold text-primary">ยินดีต้อนรับสู่ CS-KPRU</h1>
+            <p class="col-md-8 mx-auto fs-4 text-muted mt-3">
+                พื้นที่รวบรวมข้อมูล สินค้า และบริการสำหรับชาวสาขาวิชาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏกำแพงเพชร
+            </p>
+        </div>
+    </div>
+
+    <!-- ส่วนจุดประสงค์ของเว็บไซต์ (Objectives) -->
+    <div class="row align-items-md-stretch my-5">
+        <div class="col-md-12 text-center mb-4">
+            <h2 class="fw-bold">จุดประสงค์ของเว็บไซต์</h2>
+            <hr class="w-25 mx-auto text-primary" style="height: 3px;">
+        </div>
+        
+        <div class="col-md-4 mb-4">
+            <div class="h-100 p-4 bg-white border rounded-3 shadow-sm text-center">
+                <div class="mb-3">
+                    <span class="fs-1">🛒</span>
+                </div>
+                <h3 class="h4 fw-bold">ศูนย์รวมสินค้าและบริการ</h3>
+                <p class="text-muted">เป็นช่องทางในการจัดจำหน่ายและแลกเปลี่ยนสินค้า รวมถึงผลงานสร้างสรรค์ของนักศึกษาและบุคลากร</p>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="h-100 p-4 bg-white border rounded-3 shadow-sm text-center">
+                <div class="mb-3">
+                    <span class="fs-1">🌐</span>
+                </div>
+                <h3 class="h4 fw-bold">เชื่อมโยงเครือข่าย</h3>
+                <p class="text-muted">สร้างพื้นที่สื่อกลางในการติดต่อสื่อสาร แลกเปลี่ยนความรู้ และกระชับความสัมพันธ์ภายในคอมพิวเตอร์จัดเต็ม</p>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="h-100 p-4 bg-white border rounded-3 shadow-sm text-center">
+                <div class="mb-3">
+                    <span class="fs-1">🚀</span>
+                </div>
+                <h3 class="h4 fw-bold">ส่งเสริมการเรียนรู้</h3>
+                <p class="text-muted">สนับสนุนให้นักศึกษาได้ฝึกฝนทักษะการสร้างระบบและการจัดการธุรกิจในยุคดิจิทัลอย่างแท้จริง</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
